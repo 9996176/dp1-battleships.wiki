@@ -9,7 +9,8 @@ This document documented detected functional issues of BattleShips Project:
  
 **3.  Game Difficulty:**
   *  Issue Description: All game levels result in Hard AI.  
-  [[images/game_diff.png]]
+  [[images/game_diff.png]]  
+
 **4.  Discovery Controller:**
   *  Issue Description: Pressing C button is expected to change something (show ships), but nothing happens.  
   [[images/game_diff.png]]
