@@ -13,7 +13,6 @@ This document documented detected functional issues of BattleShips Project:
 
 **4.  Discovery Controller:**
   *  Issue Description: Pressing C button is expected to change something (show ships), but nothing happens.  
-  [[images/game_diff.png]]
 
 
 
