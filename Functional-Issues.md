@@ -5,7 +5,7 @@ This document documented detected functional issues of BattleShips Project:
 
 **2.  Saving high scores:**
   *  Issue Description: New players' high scores are not recorded in High Score Menu.
-  *  Possible solution: SaveScores() method is not implemented.  
+  *  Possible reason: SaveScores() method is not implemented.  
  
 **3.  Game Difficulty:**
   *  Issue Description: All game levels result in Hard AI.  
