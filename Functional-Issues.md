@@ -9,7 +9,7 @@ This document documented detected functional issues of BattleShips Project:
  
 **3.  Game Difficulty:**
   *  Issue Description: All game levels result in Hard AI.  
-  ![](images/git_diff.png)
+  [[images/game_diff.png]]
 
 
 
