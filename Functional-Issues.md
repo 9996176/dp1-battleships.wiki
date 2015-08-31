@@ -1,9 +1,9 @@
 This document documented detected functional issues of BattleShips Project:  
  
-1.  Shis deployment:  
+**1.  Shis deployment:**  
   *  Issue Description: The ship is deployed at unexpected position; specifically, the clicked row and the row where the ship placed are different.  
 
-2.  Saving high scores:
+**2.  Saving high scores:**
   *  Issue Description: New players' high scores are not recorded in High Score Menu.
   *  Possible solution: SaveScores() method is not implemented. 
 
