@@ -11,37 +11,37 @@ Contributors.txt: names of the contributors of the battleship game.
 
 README.MD: instruction to build the game.
 
-# Folder:
+###Folders:
 
-Lib folder: contain libraries files of the game
+###Lib folder: contain libraries files of the game
 
-Resources folder: contain resource files such as animations, bundles, fonts, images, panels, and sounds.
+###Resources folder: contain resource files such as animations, bundles, fonts, images, panels, and sounds.
 
 Highscores.txt: contain 10 high scores and names of players.
 
-	# Sub folders of Resources folder:
+	###Sub folders of Resources folder:
 
-	Sounds folder: contains all the sound files of the game.
+	###Sounds folder: contains all the sound files of the game.
 
-	Animations folder:
+	###Animations folder:
 
 		Startup.txt: This animation file contains the SwinGame splash screen.
 
 		Splash.txt: This animation file contains the splash and explosion animation.
 
-	Bundles folder:
+	###Bundles folder:
 
 		Splash.txt: This loads all of the resourced used by the splash screen.
 
 		FileDialog.txt: 
 
-	Fonts folder:  contains all the fonts that the game uses.
+	###Fonts folder:  contains all the fonts that the game uses.
 		
-	Images folder: contains all the image files of the game.
+	###Images folder: contains all the image files of the game.
 
-	Panels folder: 
+	###Panels folder: 
 
-# Src folder:
+###Src folder:
 
 DeploymentController.vb : The DeploymentController controls the players actions during the deployment phase.
 
@@ -95,9 +95,9 @@ Tile.vb: Tile knows its location on the grid, if it is a ship and if it has been
 
 TileView.vb: the values that are visible for a given tile.
 
-Tmp folder:
+###Tmp folder:
 
-Bin folder: contain executable file to run on windows
+###Bin folder: contain executable file to run on windows
 
 
 
