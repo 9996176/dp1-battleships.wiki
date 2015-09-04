@@ -49,6 +49,7 @@ Tile.vb: Tile knows its location on the grid, if it is a ship and if it has been
 TileView.vb: the values that are visible for a given tile.
 
 Tmp folder:
+
 Bin folder: contain executable file to run on windows
 
 
