@@ -1,14 +1,24 @@
 ### List of the files of Battleship game
 Files:
+
 Build.sh : Use to build the battleship game, copy libraries, copy resource files from into bin\debug folder (run in cmd)..
+
 Clean.sh:  remove battleship program(run in cmd)..
+
 Run.sh: start battleship game (run in cmd).
+
 Contributors.txt: names of the contributors of the battleship game.
+
 README.MD: instruction to build the game.
-Folder:
+
+## Folder:
+
 Lib folder: contain libraries files of the game
+
 Resources folder: contain resource files such as animations, bundles, fonts, images, panels, and sounds.
+
 Highscores.txt: contain 10 high scores and names of players.
+
 	Sub folders of Resources folder:
 	Sounds folder: contains all the sound files of the game.
 	Animations folder:
