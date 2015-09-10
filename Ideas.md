@@ -1,4 +1,5 @@
 ##Implementing raw C# source codes##  
+by Q.H
 After having all files converted to C# at the end of Week 5 Lab, I have tried several ways to make those files working as the legacy project and I realized that those raw C# codes are not ready to be compiled and cannot be compiled at this stage because there are a bunch of syntax errors that need to be fixed. I have tried to fix the code, but there are still many things to do. These are steps that have been made:  
 ###Choosing C# Template###  
 I used SwinGame Project template for C# (Xamarian Studio) which can be found at http://www.swingame.com/index.php/downloads.html. There is the command line template, which has *build.sh file* used to compile the code and used by legacy project; however, I already tried that template and it returned same errors as Xamarian Studio template. Therefore, I chose Xamarian Studio template which actually helps a lot to highlight syntax error.  
